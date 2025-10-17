@@ -31,7 +31,7 @@ Gestion d'annuaire de personnes avec operations CRUD et filtrage.
 1. **Cloner le projet**
    ```bash
    git clone <url-du-repo>
-   cd my-app
+   cd GrainBow
    ```
 
 2. **Installer les dépendances**
