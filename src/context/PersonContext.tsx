@@ -97,7 +97,7 @@ export const PersonProvider: React.FC<PersonProviderProps> = ({ children }) => {
 
     try {
       // Simulation d'échec réseau (10% de chance)
-      if (Math.random() < 1) {
+      if (Math.random() < 0.1) {
         throw new Error('Erreur réseau : Impossible de modifier la personne');
       }
 
